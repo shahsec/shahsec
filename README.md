@@ -1,7 +1,6 @@
 # Hi, I'm Shahnewaj Sharif 👋
 
-**Cybersecurity & WordPress Security Specialist | Malware Removal, Bug Fixing, Migration & Penetration Testing | VAPT |
-** — helping website owners find and fix security issues before attackers do. 4 years of experience, based in Dhaka, Bangladesh, working remotely worldwide.
+**Cybersecurity & WordPress Security Specialist | Malware Removal, Bug Fixing, Migration & Penetration Testing | VAPT | 4 yrs experience** — helping website owners find and fix security issues before attackers do. 4 years of experience, based in Dhaka, Bangladesh, working remotely worldwide.
 
 ## What I do
 - 🛡️ WordPress Malware Removal & Security Hardening
