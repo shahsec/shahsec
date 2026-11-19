@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Shahnewaj Sharif 👋
 
-<!--
-**shahsec/shahsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Specialist & Penetration Tester** — helping website owners find and fix security issues before attackers do. 4 years of experience, based in Dhaka, Bangladesh, working remotely worldwide.
 
-Here are some ideas to get you started:
+## What I do
+- 🔍 Penetration Testing & Vulnerability Assessment
+- 🛡️ WordPress Malware Removal & Security Hardening
+- 🐛 WordPress Error Fixing (500 errors, white screen, plugin conflicts)
+- 🔄 WordPress Migration with zero downtime
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tools I use
+Burp Suite · Nmap · OWASP Top 10 · WordPress · Linux · Acunetix
+
+## Hire me
+💼 Fiverr: https://www.fiverr.com/shahcyber
+💬 LinkedIn: https://www.linkedin.com/in/shahnewaj-sharif-12657544a
