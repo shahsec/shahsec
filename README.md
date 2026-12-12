@@ -13,7 +13,10 @@ Burp Suite · Nmap · OWASP Top 10 · WordPress · Linux · Acunetix
 🤖 **Website Security Checker Agent** — a local AI tool that checks any website's status, server, security headers and WordPress signs, then explains the results in plain English and saves a report. Runs 100% offline with Ollama. A quick check, not a full audit.
 🛒 Python edition — $9.99 (source scripts, Windows/Mac/Linux): https://shahcyber.gumroad.com/l/seccheck
 🪟 Windows EXE edition — $14.99 (ready to run, no Python needed): https://shahcyber.gumroad.com/l/seccheck-exe
-
+📦 Checker Bundle (Python + Windows EXE together) — $19.99: https://shahcyber.gumroad.com/l/seccheck-bundle
+🧩 **AI Agent Skills** — guided step-by-step processes for Claude, ChatGPT & Cursor (not one-click tools): Website Malware Cleanup Agent Skill — $9.99: https://shahcyber.gumroad.com/l/malware-cleanup-skill
+🎁 Website Skills Bundle (3 skills: Malware Cleanup + Security Setup + Store Setup & Fix) — $24.99: https://shahcyber.gumroad.com/l/website-skills-bundle
+🏪 All products: https://shahcyber.gumroad.com/
 ## Hire me
 💼 Fiverr: https://www.fiverr.com/shahcyber
 💬 LinkedIn: https://www.linkedin.com/in/shahnewaj-sharif-12657544a
