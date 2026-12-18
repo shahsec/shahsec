@@ -16,7 +16,9 @@ Burp Suite · Nmap · OWASP Top 10 · WordPress · Linux · Acunetix
 📦 Checker Bundle (Python + Windows EXE together) — $19.99: https://shahcyber.gumroad.com/l/seccheck-bundle
 🧩 **AI Agent Skills** — guided step-by-step processes for Claude, ChatGPT & Cursor (not one-click tools): Website Malware Cleanup Agent Skill — $9.99: https://shahcyber.gumroad.com/l/malware-cleanup-skill
 🎁 Website Skills Bundle (3 skills: Malware Cleanup + Security Setup + Store Setup & Fix) — $24.99: https://shahcyber.gumroad.com/l/website-skills-bundle
-🏪 All products: https://shahcyber.gumroad.com/
+🆓 Free WordPress Hacked Emergency Checklist — first-response guide for a hacked site, free download: https://shahcyber.gumroad.com/l/wordpress-hacked-checklist
+📚 Complete Website Skills Library (all 6 skills) — $39.99: https://shahcyber.gumroad.com/l/complete-skills-library
+📧 Website Form & Email Fix Agent Skill — $9.99: https://shahcyber.gumroad.com/l/form-email-fix-skill🏪 All products: https://shahcyber.gumroad.com/
 ## Hire me
 💼 Fiverr: https://www.fiverr.com/shahcyber
 💬 LinkedIn: https://www.linkedin.com/in/shahnewaj-sharif-12657544a
