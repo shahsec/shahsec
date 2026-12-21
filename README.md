@@ -18,7 +18,9 @@ Burp Suite · Nmap · OWASP Top 10 · WordPress · Linux · Acunetix
 🎁 Website Skills Bundle (3 skills: Malware Cleanup + Security Setup + Store Setup & Fix) — $24.99: https://shahcyber.gumroad.com/l/website-skills-bundle
 🆓 Free WordPress Hacked Emergency Checklist — first-response guide for a hacked site, free download: https://shahcyber.gumroad.com/l/wordpress-hacked-checklist
 📚 Complete Website Skills Library (all 6 skills) — $39.99: https://shahcyber.gumroad.com/l/complete-skills-library
-📧 Website Form & Email Fix Agent Skill — $9.99: https://shahcyber.gumroad.com/l/form-email-fix-skill🏪 All products: https://shahcyber.gumroad.com/
+📧 Website Form & Email Fix Agent Skill — $9.99: https://shahcyber.gumroad.com/l/form-email-fix-skill
+🚨 Website Attack Early Warning Agent — watches your Apache/Nginx logs and sends a Telegram + email alert while an attacker is probing your site, so you can react early. Early detection, not prediction or blocking — $19.99: https://shahcyber.gumroad.com/l/early-warning-agent
+🏪 All products: https://shahcyber.gumroad.com/
 ## Hire me
 💼 Fiverr: https://www.fiverr.com/shahcyber
 💬 LinkedIn: https://www.linkedin.com/in/shahnewaj-sharif-12657544a
